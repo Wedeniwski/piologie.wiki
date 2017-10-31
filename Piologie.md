@@ -2,8 +2,7 @@
 
 published at Technical Report WSI 96-35 at the Department of Computing Science of the University of Tuebingen, 1996
 
-Piologie-iconThe mathematical library to calculate with numbers of arbitrary precision runs on every platform. The latest stable version is 1.3.3. It is also available on mobile devices
-Piologie
+The mathematical library to calculate with numbers of arbitrary precision runs on every platform. The latest stable version is 1.3.3.
 
 Many computational records were done based on it:
 
